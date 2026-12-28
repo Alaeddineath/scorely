@@ -1,0 +1,14 @@
+{
+  "name": "Scorely: score keeper for table games",
+  "short_name": "Scorely",
+  "description": "Keep the score of card, domino and board games at the table: dominoes, belote, tarneeb, chkobba, rummy and more, with stats and table tools. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4fb",
+  "theme_color": "#3730a3",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
